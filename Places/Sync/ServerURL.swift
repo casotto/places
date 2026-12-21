@@ -20,7 +20,7 @@ enum ServerURL {
         var isEncrypted: Bool
     }
 
-    /// Accepts `https://host[:port]`, and `http://` only for an IP address,
+    /// Accepts `https://host[:port]`, and `http://` only for a private IP address,
     /// `localhost` or a `.local` name. No path, query or credentials.
     static func parse(_ text: String) -> Parsed? {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -47,10 +47,16 @@ enum ServerURL {
 
     private static func isLocal(_ host: String) -> Bool {
         if host == "localhost" || host.hasSuffix(".local") { return true }
-        let parts = host.split(separator: ".", omittingEmptySubsequences: false)
-        return parts.count == 4 && parts.allSatisfy { part in
-            guard let value = Int(part) else { return false }
-            return (0...255).contains(value) && String(value) == part
+        let parts = host.split(separator: ".", omittingEmptySubsequences: false).map { part -> Int? in
+            guard let value = Int(part), (0...255).contains(value), String(value) == part else { return nil }
+            return value
+        }
+        guard parts.count == 4, let a = parts[0], let b = parts[1], parts[2] != nil, parts[3] != nil else { return false }
+        // Only private and loopback addresses, plus the tailnet range: never a public one.
+        switch (a, b) {
+        case (10, _), (127, _), (192, 168), (169, 254): return true
+        case (172, 16...31), (100, 64...127): return true
+        default: return false
         }
     }
 }

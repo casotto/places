@@ -38,12 +38,12 @@ import Testing
     }
 
     @Test(arguments: [
-        #"{"schema":1,"id":"walk","title":"t","kind":"route","accent":"#c98500","places":[]}"#,
-        #"{"schema":1,"id":"walk","title":"t","kind":"route","accent":"#c98500","places":[{"id":"a","name":"n","lat":95,"lon":0,"order":1}]}"#,
-        #"{"schema":1,"id":"walk","title":"t","kind":"route","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0}]}"#,
-        #"{"schema":1,"id":"walk","title":"t","kind":"area","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0},{"id":"a","name":"n","lat":1,"lon":0}]}"#,
-        #"{"schema":1,"id":"walk","title":"t","kind":"area","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0,"photo":{"file":"../x.jpg","sha":"0123456789abcdef"}}]}"#,
-        #"{"schema":1,"id":"../walk","title":"t","kind":"area","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0}]}"#,
+        ##"{"schema":1,"id":"walk","title":"t","kind":"route","accent":"#c98500","places":[]}"##,
+        ##"{"schema":1,"id":"walk","title":"t","kind":"route","accent":"#c98500","places":[{"id":"a","name":"n","lat":95,"lon":0,"order":1}]}"##,
+        ##"{"schema":1,"id":"walk","title":"t","kind":"route","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0}]}"##,
+        ##"{"schema":1,"id":"walk","title":"t","kind":"area","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0},{"id":"a","name":"n","lat":1,"lon":0}]}"##,
+        ##"{"schema":1,"id":"walk","title":"t","kind":"area","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0,"photo":{"file":"../x.jpg","sha":"0123456789abcdef"}}]}"##,
+        ##"{"schema":1,"id":"../walk","title":"t","kind":"area","accent":"#c98500","places":[{"id":"a","name":"n","lat":1,"lon":0}]}"##,
         "not json",
     ])
     func invalidListsAreRefused(json: String) {
@@ -65,7 +65,7 @@ import Testing
     }
 
     @Test func categoryColourWinsOverAccent() throws {
-        let json = #"{"schema":1,"id":"area","title":"t","kind":"area","accent":"#c98500","categories":[{"id":"shop","name":"Shops","color":"#112233"}],"places":[{"id":"a","name":"n","lat":1,"lon":0,"category":"shop"},{"id":"b","name":"n","lat":1,"lon":0}]}"#
+        let json = ##"{"schema":1,"id":"area","title":"t","kind":"area","accent":"#c98500","categories":[{"id":"shop","name":"Shops","color":"#112233"}],"places":[{"id":"a","name":"n","lat":1,"lon":0,"category":"shop"},{"id":"b","name":"n","lat":1,"lon":0}]}"##
         let list = try PlaceList.decode(Data(json.utf8))
         #expect(list.colorHex(for: list.places[0]) == "#112233")
         #expect(list.colorHex(for: list.places[1]) == "#c98500")

@@ -74,6 +74,11 @@ import Testing
         ("http://localhost:7522", true, false),
         ("http://tower.example.ts.net:7522", false, false),
         ("http://999.1.1.1", false, false),
+        ("http://8.8.8.8:7522", false, false),
+        ("http://172.32.0.1", false, false),
+        ("http://172.16.0.1", true, false),
+        ("http://100.73.228.120:7522", true, false),
+        ("http://100.128.0.1", false, false),
         ("ftp://192.168.1.10", false, false),
         ("https://user:pw@host", false, false),
         ("https://host/path", false, false),
@@ -85,5 +90,21 @@ import Testing
         let parsed = ServerURL.parse(text)
         #expect((parsed != nil) == accepted)
         if accepted { #expect(parsed?.isEncrypted == encrypted) }
+    }
+}
+
+@Suite struct PhotoLoaderTests {
+    @Test func seedPhotoLoadsDownsampled() throws {
+        let seed = try #require(Bundle.main.url(forResource: "Seed", withExtension: nil))
+        let url = seed.appendingPathComponent("nyc-christmas-lights/img/stop01.jpg")
+        let image = try #require(PhotoLoader.image(at: url, maxPixelSize: 100))
+        #expect(max(image.size.width, image.size.height) <= 100)
+    }
+
+    @Test func notAnImageGivesNothing() throws {
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("\(UUID().uuidString).jpg")
+        try Data("not an image".utf8).write(to: url)
+        defer { try? FileManager.default.removeItem(at: url) }
+        #expect(PhotoLoader.image(at: url) == nil)
     }
 }

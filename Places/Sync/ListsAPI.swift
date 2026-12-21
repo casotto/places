@@ -66,10 +66,10 @@ struct HTTPListsAPI: ListsAPI {
 
     private func get(_ path: [String], limit: Int) async throws -> Data {
         let url = path.reduce(baseURL) { $0.appendingPathComponent($1) }
-        let data: Data
-        let response: URLResponse
         do {
-            (data, response) = try await session.data(from: url)
+            return try await read(url, limit: limit)
+        } catch let error as SyncError {
+            throw error
         } catch is CancellationError {
             throw CancellationError()
         } catch let error as URLError where error.code == .cancelled {
@@ -77,9 +77,24 @@ struct HTTPListsAPI: ListsAPI {
         } catch {
             throw SyncError.unreachable
         }
+    }
+
+    /// Reads the body as it arrives and stops at the limit, so an oversized answer
+    /// is never held in memory whole.
+    private func read(_ url: URL, limit: Int) async throws -> Data {
+        let (bytes, response) = try await session.bytes(from: url)
         guard let http = response as? HTTPURLResponse else { throw SyncError.badResponse("not HTTP") }
         guard http.statusCode == 200 else { throw SyncError.http(http.statusCode) }
-        guard data.count <= limit else { throw SyncError.badResponse("response too large") }
+        guard http.expectedContentLength <= Int64(limit) else { throw SyncError.badResponse("response too large") }
+        var data = Data()
+        data.reserveCapacity(max(0, min(limit, Int(http.expectedContentLength))))
+        for try await byte in bytes {
+            guard data.count < limit else {
+                bytes.task.cancel()
+                throw SyncError.badResponse("response too large")
+            }
+            data.append(byte)
+        }
         return data
     }
 }

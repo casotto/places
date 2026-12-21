@@ -13,7 +13,7 @@ struct PlaceDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 if let url = model.cache.photoURL(listID: entry.list.id, place: place),
-                   let image = UIImage(contentsOfFile: url.path) {
+                   let image = PhotoLoader.image(at: url) {
                     Image(uiImage: image)
                         .resizable()
                         .scaledToFit()
