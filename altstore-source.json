@@ -1,0 +1,48 @@
+{
+  "name": "Mini Apps",
+  "identifier": "dev.miniapps.places.source",
+  "sourceURL": "https://raw.githubusercontent.com/casotto/places/main/altstore-source.json",
+  "subtitle": "Personal mini apps",
+  "iconURL": "https://raw.githubusercontent.com/casotto/places/main/icon.png",
+  "description": "Personal mini apps.",
+  "website": "https://github.com/casotto/places",
+  "tintColor": "C98500",
+  "apps": [
+    {
+      "name": "Places",
+      "bundleIdentifier": "dev.miniapps.places",
+      "developerName": "Mini Apps",
+      "subtitle": "Place lists on a map",
+      "localizedDescription": "Place lists from your own server as pins on a map, with live GPS and walking routes.",
+      "iconURL": "https://raw.githubusercontent.com/casotto/places/main/icon.png",
+      "tintColor": "C98500",
+      "category": "travel",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-21",
+          "localizedDescription": "Places 0.1.0",
+          "downloadURL": "https://github.com/casotto/places/releases/download/v0.1.0/Places-unsigned-v0.1.0.ipa",
+          "size": 4288901,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "Places shows where you are on the map and how far each place is from you."
+        }
+      },
+      "version": "0.1.0",
+      "buildVersion": "2",
+      "versionDate": "2026-12-21",
+      "versionDescription": "Places 0.1.0",
+      "downloadURL": "https://github.com/casotto/places/releases/download/v0.1.0/Places-unsigned-v0.1.0.ipa",
+      "size": 4288901,
+      "minOSVersion": "17.0"
+    }
+  ],
+  "news": []
+}
