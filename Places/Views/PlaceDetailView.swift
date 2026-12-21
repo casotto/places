@@ -79,6 +79,8 @@ struct PlaceDetailView: View {
                 }
                 .controlSize(.large)
 
+                neighbours
+
                 ForEach(Array((place.sections ?? []).enumerated()), id: \.offset) { index, section in
                     VStack(alignment: .leading, spacing: 6) {
                         Text(section.title)
@@ -91,10 +93,11 @@ struct PlaceDetailView: View {
                     .padding(.top, 4)
                 }
 
-                neighbours
             }
             .padding(16)
         }
+        // A new place starts at its top, not where the last one was scrolled to.
+        .id(entry.id)
         .navigationTitle(entry.list.title)
         .navigationBarTitleDisplayMode(.inline)
     }
