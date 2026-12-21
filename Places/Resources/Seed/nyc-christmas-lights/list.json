@@ -1,0 +1,340 @@
+{
+ "schema": 1,
+ "id": "nyc-christmas-lights",
+ "title": "NYC Christmas Lights Walk",
+ "subtitle": "Herald Square → Columbus Circle",
+ "kind": "route",
+ "accent": "#c98500",
+ "credit": "Stops read from Alberto Araiz's “You're doing the NYC Christmas lights wrong” reel",
+ "stats": {
+  "miles": 2.5,
+  "hours": 2
+ },
+ "places": [
+  {
+   "id": "stop-01",
+   "order": 1,
+   "name": "Macy's Herald Square",
+   "lat": 40.75064,
+   "lon": -73.9882,
+   "address": "151 W 34th St",
+   "blurb": "The famous holiday windows",
+   "note": "Windows up until 4 January",
+   "mapsQuery": "Macy's Herald Square, 151 W 34th St, New York, NY 10001",
+   "sections": [
+    {
+     "title": "History",
+     "text": "Rowland H. Macy's first New York store opened on Sixth Avenue at 14th Street in 1858; first day's takings were $11.08. The flagship moved uptown to Herald Square in 1902 — so far north of the other dry-goods stores that it ran a steam wagonette to carry shoppers the twenty blocks. The 1901–02 De Lemos & Cordes building then grew west and north until it filled the block. One five-storey holdout on the corner was bought by a rival purely to block the expansion; Macy's built around it, and when it finally sold for a record $1 million in 1911 it was nicknamed the Million Dollar Corner."
+    },
+    {
+     "title": "At Christmas",
+     "text": "Macy's has used a store Santa, themed exhibits and lit windows to pull in customers since its earliest years, and New York's whole department-store window tradition starts here, in 1874. Today it is six animated windows on the Broadway side, a new theme each year, built by Standard Transmission Productions since 2012. Inside, Santaland — a 13,000 sq ft walk-through to Santa on the 8th floor, about 200,000 visitors a season — opens the day after the store's Santa rides in the Thanksgiving Day Parade. That parade began in 1924 as the Macy's Christmas Parade and still ends at this door, with Santa's arrival marking the start of the season."
+    }
+   ],
+   "photo": {
+    "file": "stop01.jpg",
+    "sha": "bd777e6483906d61"
+   }
+  },
+  {
+   "id": "stop-02",
+   "order": 2,
+   "name": "Empire State Building",
+   "lat": 40.74844,
+   "lon": -73.98565,
+   "address": "20 W 34th St",
+   "blurb": "Lit up red and green",
+   "note": "Best view: 34th St and Fifth",
+   "mapsQuery": "Empire State Building, 20 W 34th St, New York, NY 10001",
+   "sections": [
+    {
+     "title": "History",
+     "text": "Built in barely thirteen months across 1930–31 on the site of the old Waldorf–Astoria, at the finish of the “Race into the Sky” against 40 Wall Street and the Chrysler Building. It opened on 1 May 1931, took the world's-tallest title from the Chrysler, and held it until the World Trade Center's North Tower passed it in 1970."
+    },
+    {
+     "title": "At Christmas",
+     "text": "The floodlit crown has been colour-matched to the calendar since 12 October 1977, and the technology behind it has moved steadily: white searchlights in 1932, 204 metal-halide lamps in 1976, and 1,200 computer-controlled LED fixtures in 2012, which took the palette from nine colours to over sixteen million. Red and green through December is the holiday scheme the reel is pointing at. The building also runs an annual Holiday Music-to-Lights Show, a choreographed sequence broadcast in sync on Z100, 103.5 KTU and 106.7 Lite FM on most nights up to 25 December — a format it first tried on 26 November 2012, set to music by Alicia Keys."
+    }
+   ],
+   "photo": {
+    "file": "stop02.jpg",
+    "sha": "0a60e3da3abb515b"
+   }
+  },
+  {
+   "id": "stop-03",
+   "order": 3,
+   "name": "NY Public Library",
+   "lat": 40.75319,
+   "lon": -73.98224,
+   "address": "476 5th Ave (at 42nd St)",
+   "blurb": "The lions on Fifth Avenue",
+   "note": "Free. The lions wear wreaths",
+   "mapsQuery": "New York Public Library, 476 5th Ave, New York, NY 10018",
+   "sections": [
+    {
+     "title": "History",
+     "text": "The main branch was built 1897–1911 on the site of the Croton Reservoir, to a Beaux-Arts design by Carrère & Hastings chosen from 88 competition entries. Carrère died before it opened: in March 1911 two thousand people filed past his coffin in the rotunda. The great reading room sits on top of seven floors of stacks, and the building was dedicated on 23 May 1911."
+    },
+    {
+     "title": "At Christmas",
+     "text": "The two marble lions have flanked the Fifth Avenue entrance since 1911, and were named Patience and Fortitude by Mayor Fiorello La Guardia in the 1930s, for the qualities he thought Depression-era New Yorkers most needed. Their holiday wreaths are an old tradition that lapsed: they were dropped in 2004 and did not return until 5 December 2013. The wreaths are purpose-made — no metal, and nothing that holds water — so the marble underneath survives the season."
+    }
+   ],
+   "photo": {
+    "file": "stop03.jpg",
+    "sha": "2ef412c04c0ff0e0"
+   }
+  },
+  {
+   "id": "stop-04",
+   "order": 4,
+   "name": "Bryant Park Village",
+   "lat": 40.75374,
+   "lon": -73.98348,
+   "address": "Bryant Park, 42nd St & 6th Ave",
+   "blurb": "Rink, tree and holiday shops",
+   "note": "Shops open until 3 January",
+   "mapsQuery": "Bank of America Winter Village at Bryant Park, New York, NY 10018",
+   "sections": [
+    {
+     "title": "History",
+     "text": "The site opened in 1847 as Reservoir Square, beside the Croton Distributing Reservoir. It held the Crystal Palace for the 1853 Exhibition of the Industry of All Nations until the building burned down in 1858; it was renamed in 1884 for the abolitionist and journalist William Cullen Bryant, rebuilt in 1933–34 to Lusby Simpson's plan, then declined for half a century until the 1988–92 restoration by Hanna/Olin — the work that also buried the library's stacks beneath the lawn. Bryant Park Corporation, founded in 1980, runs it: the public-private model most other city parks have since copied."
+    },
+    {
+     "title": "At Christmas",
+     "text": "Modelled on Europe's Christkindlmarkt, the Holiday Shops opened in 2002 with 80 boutiques and were slow to catch on until the ice rink arrived in 2005, which turned the park into a fixture of the Manhattan Christmas. Urbanspace took the market over in 2016 — it had passed 170 shops by 2018 — and rebranded the rinkside eatery as The Lodge the same year. The lawn closes at the end of October to be rebuilt as Bank of America Winter Village, complete with a Norway spruce; the whole thing goes up in about two weeks."
+    }
+   ],
+   "photo": {
+    "file": "stop04.jpg",
+    "sha": "36cdf3447a3111a7"
+   }
+  },
+  {
+   "id": "stop-05",
+   "order": 5,
+   "name": "Giant Red Ornaments",
+   "lat": 40.75958,
+   "lon": -73.98172,
+   "address": "1251 6th Ave (49th–50th St)",
+   "blurb": "The Sixth Avenue baubles",
+   "note": "Free. Great photo stop",
+   "mapsQuery": "Giant Red Ornaments, 1251 6th Ave, New York, NY 10020",
+   "sections": [
+    {
+     "title": "History",
+     "text": "The building behind the baubles is 1251 Avenue of the Americas, the “X” of the XYZ Buildings — the 1960s–70s southern extension of Rockefeller Center drawn up by Wallace Harrison, and the first of the three to be finished, in 1971. At 750 ft and 54 storeys it is the second-tallest building in Rockefeller Center and almost invisible from a distance, walled in by neighbours over 500 ft. Its sunken plaza holds a two-tier pool and fountains, plus John Seward Johnson II's bronze Out to Lunch — the same series as the one that used to stand outside 270 Park Avenue. Exxon, its original tenant, sold the tower to Mitsui for $610 million in 1986 and left for Texas in 1989."
+    },
+    {
+     "title": "At Christmas",
+     "text": "Every December the fountain is filled with a pyramid of giant red ornaments — reported at 25 ft tall, made by the Dallas firm VenueArts — that have been a Sixth Avenue photo stop since 1993. They are free, indifferent to opening hours, and up from roughly 23 November to 6 January. They are also one panel of a longer dressing of the avenue: giant candy canes and towering nutcrackers carry the same theme up Sixth from 49th to 52nd Street."
+    }
+   ],
+   "photo": {
+    "file": "stop05.jpg",
+    "sha": "a61e7c3718b44873"
+   }
+  },
+  {
+   "id": "stop-06",
+   "order": 6,
+   "name": "Radio City Music Hall",
+   "lat": 40.75996,
+   "lon": -73.97997,
+   "address": "1260 6th Ave (at 50th St)",
+   "blurb": "Neon marquee and giant tree",
+   "note": "Christmas Spectacular to 4 Jan",
+   "mapsQuery": "Radio City Music Hall, 1260 6th Ave, New York, NY 10020",
+   "sections": [
+    {
+     "title": "History",
+     "text": "Radio City opened on 27 December 1932 in a house designed by Edward Durell Stone and Donald Deskey, on land the Metropolitan Opera had bought for a new opera house before the 1929 crash killed the plan. Opening night ran from 8pm to 2am and was a critical disaster — “the unveiling of the world's best bust”, one reviewer wrote — and within a year the Music Hall had converted to film-and-stage spectacle. By 1978 it was in debt and booked to close; a grassroots campaign got it landmarked that March and kept it open. The 1999 gut renovation cost $70 million against a $25 million estimate."
+    },
+    {
+     "title": "At Christmas",
+     "text": "The Christmas Spectacular was first staged on 21 December 1933, a year after the hall opened, alongside the RKO film Flying Down to Rio and a Disney Silly Symphony. Two numbers from that first edition — the Rockettes' “Parade of the Wooden Soldiers” and “The Living Nativity” — have been in every version since. It runs about 90 minutes with more than 140 performers. In ninety-odd years it has been cancelled twice: all of 2020 for COVID, and mid-December 2021 when the cast and crew went down with it."
+    }
+   ],
+   "photo": {
+    "file": "stop06.jpg",
+    "sha": "de8942914820bc21"
+   }
+  },
+  {
+   "id": "stop-07",
+   "order": 7,
+   "name": "Rockefeller Tree",
+   "lat": 40.75874,
+   "lon": -73.97867,
+   "address": "45 Rockefeller Plaza (49th–50th St)",
+   "blurb": "The tree, the rink, the angels",
+   "note": "Lit 2 December, up to mid January",
+   "mapsQuery": "Rockefeller Center Christmas Tree, 45 Rockefeller Plaza, New York, NY 10111",
+   "sections": [
+    {
+     "title": "History",
+     "text": "Rockefeller Center is the Depression-era complex John D. Rockefeller Jr. built on land Columbia University leased him, after the Met's new opera house fell through in December 1929. Radio City Music Hall and the first buildings went up in 1932–33, and the lower plaza's unprofitable retail space became an ice rink in 1936. Paul Manship's gilded Prometheus was installed above it in 1934."
+    },
+    {
+     "title": "At Christmas",
+     "text": "The first tree was not an official one. In 1931, with the complex still a building site, Italian, Greek and Irish workers pooled their wages for a 20 ft balsam fir on Christmas Eve and hung it with strings of cranberries, paper garlands and a few tin cans. The first official tree, 50 ft, was lit in 1933. Today it is a Norway spruce of 69–100 ft, put up in mid-November and lit the Wednesday after Thanksgiving, delivered on a telescoping trailer and held by four guy wires and a steel spike, scouted by head gardener Erik Pauzé — usually in somebody's back yard. About 50,000 multicoloured LEDs, and since 2018 a Swarovski star by Daniel Libeskind: 70 spikes, three million crystals, 900 lb. It stays up to at least 6 January. In wartime it went unlit, and in 1942 three smaller trees went up instead, one in each colour of the flag."
+    }
+   ],
+   "photo": {
+    "file": "stop07.jpg",
+    "sha": "d2bd3129dabdfb85"
+   }
+  },
+  {
+   "id": "stop-08",
+   "order": 8,
+   "name": "Saks Fifth Avenue",
+   "lat": 40.75795,
+   "lon": -73.97673,
+   "address": "611 5th Ave (49th–50th St)",
+   "blurb": "Light show on the facade",
+   "note": "Light show from 23 November",
+   "mapsQuery": "Saks Fifth Avenue, 611 5th Ave, New York, NY 10022",
+   "sections": [
+    {
+     "title": "History",
+     "text": "Saks & Company's Fifth Avenue store is the one the upscale retailer kept when it moved off Herald Square; the old building at 34th and Broadway became Saks-34th Street, was sold to Bernard Gimbel, and appears as the Gimbel's flagship in the 1947 film Miracle on 34th Street. Saks Fifth Avenue is now part of Saks Global, which bought Neiman Marcus in December 2024 and filed for Chapter 11 in January 2026."
+    },
+    {
+     "title": "At Christmas",
+     "text": "The facade light show dates to 2004, when Saks dressed the building in 50 giant illuminated snowflakes. It has had a new theme nearly every year since, runs free and on a loop after dark, and is switched on the same night as the holiday windows — traditionally the Monday before Thanksgiving, 23 November this year. Recent editions have leaned on partnerships and projection mapping: Dior's Carousel of Dreams, and for 2026 a show set to Taylor Swift's “Welcome to New York”."
+    }
+   ],
+   "photo": {
+    "file": "stop08.jpg",
+    "sha": "6829977c551c7c93"
+   }
+  },
+  {
+   "id": "stop-09",
+   "order": 9,
+   "name": "St. Patrick's",
+   "lat": 40.75846,
+   "lon": -73.97579,
+   "address": "5 5th Ave (at 50th St)",
+   "blurb": "The cathedral, all lit up",
+   "note": "Free to step inside",
+   "mapsQuery": "St. Patrick's Cathedral, 5 5th Ave, New York, NY 10018",
+   "sections": [
+    {
+     "title": "History",
+     "text": "The cornerstone was laid on 15 August 1858 in front of a reported 100,000 spectators, just south of the diocese's orphanage. The money ran out in 1860 with the walls 12 ft up, and the Civil War stopped work for years; the cathedral opened on 25 May 1879. Its twin spires went up in 1888 at 329.5 ft — briefly the tallest structures in the city — and the building was finally consecrated in 1910, once the debt was cleared. A three-year restoration finished in September 2015, days before Pope Francis visited."
+    },
+    {
+     "title": "At Christmas",
+     "text": "Midnight Mass here is a tradition of nearly 150 years, going back to the year the cathedral opened, and it was the first ever televised: the 24 December 1948 Mass went out live and changed how the country watched Christmas Eve. The Lady Chapel, east of the apse behind the high altar, held its first Mass at Christmas 1906. The cathedral is free to step inside, and the reel's advice is the right one — go in."
+    }
+   ],
+   "photo": {
+    "file": "stop09.jpg",
+    "sha": "e855cb42bf3c856f"
+   }
+  },
+  {
+   "id": "stop-10",
+   "order": 10,
+   "name": "Lotte New York Palace",
+   "lat": 40.7578,
+   "lon": -73.9745,
+   "address": "455 Madison Ave (50th–51st St)",
+   "blurb": "A hidden courtyard tree",
+   "note": "Free. Just walk into the courtyard",
+   "mapsQuery": "Lotte New York Palace, 455 Madison Ave, New York, NY 10022",
+   "sections": [
+    {
+     "title": "History",
+     "text": "The courtyard belongs to the Villard Houses: six residences built 1882–85 for the railroad magnate Henry Villard, arranged around a court modelled on the Apostolic Chancery at the Vatican, with a fountain and a circular carriage drive. Villard was bankrupt almost the moment he moved in — he took possession on 17 December 1883 and later called living there “always a nightmare”. In the 1970s the archdiocese, which had acquired the houses, leased the air rights to Harry Helmsley for 99 years; the 50-storey tower went up behind them over loud objection (the critic Ada Louise Huxtable called the design “a death-dealing rather than a life-giving ‘solution’”). Lotte Hotels & Resorts of South Korea bought the hotel for $805 million in 2015."
+    },
+    {
+     "title": "At Christmas",
+     "text": "The courtyard is dressed every holiday season, and the tree is the reason to detour: it carries over 4,500 lights and more than 1,000 ornaments, and it is free. You walk in off Madison Avenue between 50th and 51st, under the wrought-iron arch with its Florentine lamp, and stand in what was a private carriage yard."
+    }
+   ],
+   "photo": {
+    "file": "stop10.jpg",
+    "sha": "c937adb0acf18e08"
+   }
+  },
+  {
+   "id": "stop-11",
+   "order": 11,
+   "name": "Cartier",
+   "lat": 40.7602,
+   "lon": -73.9741,
+   "address": "653 5th Ave (at 52nd St)",
+   "blurb": "The mansion dressed in red",
+   "note": "Best seen after dark",
+   "mapsQuery": "Cartier, 653 5th Ave, New York, NY 10022",
+   "sections": [
+    {
+     "title": "History",
+     "text": "The building is the Morton F. Plant House, a five-storey limestone mansion finished in 1905 to a design by Robert W. Gibson, at a cost of $400,000. The Vanderbilts sold Plant the plot on condition that it stay a private residence for 25 years. Cartier leased it in 1916 at $50,000 a year and bought it outright in 1917 for $100 in cash plus a double strand of 128 matched natural pearls valued at $1 million — the necklace Mae Plant had admired in Cartier's earlier window on Fifth Avenue. (Cultured pearls later collapsed the market; by her death in 1956 the necklace was worth $151,000.) William Welles Bosworth converted it, and the Fifth Avenue Association gave the alteration its gold medal that November."
+    },
+    {
+     "title": "At Christmas",
+     "text": "Every December the mansion is wrapped in a red ribbon and bow, and has been since 1979. It is two lengths of red ribbon running up the facade, meeting at a 14 ft wide LED bow; the lighting was designed by the London firm Metropolis Group of Companies and built in Wales. Best after dark, and best from across the street — you need the distance to see the whole package."
+    }
+   ],
+   "photo": {
+    "file": "stop11.jpg",
+    "sha": "0fc6c8212bbe74ef"
+   }
+  },
+  {
+   "id": "stop-12",
+   "order": 12,
+   "name": "Bergdorf Goodman",
+   "lat": 40.76361,
+   "lon": -73.97377,
+   "address": "754 5th Ave (57th–58th St)",
+   "blurb": "The best windows in town",
+   "note": "Window shop the holiday windows",
+   "mapsQuery": "Bergdorf Goodman, 754 5th Ave, New York, NY 10019",
+   "sections": [
+    {
+     "title": "History",
+     "text": "Bergdorf Goodman has occupied its Fifth Avenue building since 1928. The men's store moved across the street into the former FAO Schwarz space at 745 Fifth Avenue in 1990, and the main floor was restored in 2002. The store's modern approach to its windows took shape in the late 1990s under Linda Fargo and David Hoey, whose props departments build the displays by hand over months. Like Saks, it is now part of Saks Global, which filed for Chapter 11 in January 2026."
+    },
+    {
+     "title": "At Christmas",
+     "text": "Bergdorf's are the windows people argue about. New York's store-window tradition starts with Macy's in 1874, and window dressing became an art form here in the 1940s, when Tiffany's Gene Moore brought humour and storytelling to the glass; by the 1970s the city's window artists were staging outright street theatre. Bergdorf's own run is the most design-forward in town — one theme a year, built like a stage set, one window per scene. Two blocks north, at 59th and Fifth, Grand Army Plaza puts up a 32 ft Hanukkah menorah every year, the Guinness record holder for the world's largest since 2006."
+    }
+   ],
+   "photo": {
+    "file": "stop12.jpg",
+    "sha": "0195b3702ddf6b1f"
+   }
+  },
+  {
+   "id": "stop-13",
+   "order": 13,
+   "name": "Columbus Circle Market",
+   "lat": 40.7677,
+   "lon": -73.982,
+   "address": "Columbus Circle, 59th St & 8th Ave",
+   "blurb": "The holiday market to finish",
+   "note": "Open 3 to 31 December",
+   "mapsQuery": "Columbus Circle Holiday Market, Columbus Circle, New York, NY 10019",
+   "sections": [
+    {
+     "title": "History",
+     "text": "Columbus Circle sits at the south-west corner of Central Park, where Broadway, Eighth Avenue and Central Park West meet — a junction re-engineered over and over: William Phelps Eno's 1905 plan, another in 1941 that the war deferred and 1949 finally built, and a third in 1956 for the opening of the New York Coliseum on the circle's west side. The 70 ft Columbus monument has stood at the centre since 1892. Around it, 5 Columbus Circle went up in 1912 as the headquarters of the United States Rubber Company, part of Broadway's “Automobile Row”, and 3 Columbus Circle carried General Motors' headquarters from 1927 to 1968."
+    },
+    {
+     "title": "At Christmas",
+     "text": "The Holiday Market is the finish line of the walk: it takes the south-west corner of Central Park from 1 to 31 December (2026 is its twentieth year) with more than 100 vendors, and it stays open between Christmas and New Year's when most of the city's other markets have packed up. The circle's other winter marker predates it — the Pulitzer Fountain, up Fifth Avenue at Grand Army Plaza, was lit for the Christmas season through the middle of the 20th century."
+    }
+   ],
+   "photo": {
+    "file": "stop13.jpg",
+    "sha": "436c50604a0cee6c"
+   }
+  }
+ ]
+}
